@@ -1,0 +1,26 @@
+{
+  "vertices": [
+    { "id": "H", "name": "Дом", "delay": 0 },
+    { "id": "BS", "name": "Остановка автобуса", "delay": 0 },
+    { "id": "TS", "name": "Остановка трамвая", "delay": 0 },
+    { "id": "Cafe", "name": "Кофейня (ожидание заказа)", "delay": 4 },
+    { "id": "M", "name": "Метро", "delay": 0 },
+    { "id": "X", "name": "Переход со светофором", "delay": 2 },
+    { "id": "E1", "name": "Центральный вход", "delay": 0 },
+    { "id": "E2", "name": "Технический вход (дольше до аудитории)", "delay": 3 }
+  ],
+  "edges": [
+    { "from": "H", "to": "BS", "weight": 6 },
+    { "from": "H", "to": "TS", "weight": 11 },
+    { "from": "H", "to": "Cafe", "weight": 14 },
+    { "from": "BS", "to": "M", "weight": 10 },
+    { "from": "BS", "to": "E1", "weight": 22 },
+    { "from": "TS", "to": "M", "weight": 9 },
+    { "from": "TS", "to": "X", "weight": 16 },
+    { "from": "Cafe", "to": "X", "weight": 12 },
+    { "from": "M", "to": "E1", "weight": 8 },
+    { "from": "X", "to": "E1", "weight": 7 },
+    { "from": "M", "to": "E2", "weight": 9 },
+    { "from": "X", "to": "E2", "weight": 10 }
+  ]
+}
